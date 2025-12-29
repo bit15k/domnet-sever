@@ -1,0 +1,22 @@
+# 1. Python 虚拟环境与缓存
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 2. 本地数据库与临时文件
+*.db
+*.db-journal
+*.sqlite3
+
+# 3. 压缩包与打包输出
+*.zip
+*.tar.gz
+
+# 4. IDE 配置文件
+.vscode/
+.idea/
+
+# 5. R 语言临时数据
+.Rhistory
+.RData
